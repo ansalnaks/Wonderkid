@@ -1,0 +1,279 @@
+
+.color-shape-section {
+  padding: 100px 7%;
+  background: linear-gradient(135deg, #fff1e7, #f4eaff, #fff6d9);
+  overflow: hidden;
+}
+
+.color-shape-container {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.color-shape-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.adventure-label {
+  display: inline-block;
+  padding: 9px 20px;
+  background: white;
+  color: #9b72d0;
+  border-radius: 30px;
+  font-weight: 800;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.color-shape-heading h2 {
+  font-family: "Baloo 2", cursive;
+  font-size: clamp(38px, 5vw, 58px);
+  color: #44345d;
+  margin: 15px 0 5px;
+}
+
+.color-shape-heading h2 span {
+  color: #f19a59;
+}
+
+.color-shape-heading p {
+  color: #82768f;
+  font-size: 17px;
+}
+
+.color-shape-game {
+  max-width: 760px;
+  margin: auto;
+  padding: 35px;
+  background: white;
+  border-radius: 30px;
+  box-shadow: 0 15px 45px rgba(103, 75, 130, 0.12);
+}
+
+.game-topbar {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  color: #76668d;
+  font-weight: 800;
+  font-size: 15px;
+}
+
+.game-progress {
+  height: 10px;
+  background: #f0eaf7;
+  border-radius: 20px;
+  margin: 18px 0 25px;
+  overflow: hidden;
+}
+
+.game-progress div {
+  height: 100%;
+  background: linear-gradient(90deg, #f5a66d, #bd91e9);
+  border-radius: inherit;
+}
+
+.challenge-content {
+  text-align: center;
+}
+
+.challenge-emoji {
+  font-size: 65px;
+  margin: 15px 0;
+}
+
+.challenge-content h3 {
+  font-family: "Baloo 2", cursive;
+  font-size: 32px;
+  color: #44345d;
+  margin: 0;
+}
+
+.challenge-content > p {
+  color: #9689a4;
+  margin: 5px 0 28px;
+}
+
+.color-shape-options {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+}
+
+.color-shape-option {
+  min-height: 155px;
+  padding: 18px 10px;
+  border: 2px solid #eee8f5;
+  border-radius: 22px;
+  background: #fff;
+  color: #55476a;
+  font-family: "Nunito", sans-serif;
+  font-size: 15px;
+  font-weight: 800;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  cursor: pointer;
+  position: relative;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.color-shape-option:disabled {
+  cursor: default;
+}
+
+.color-shape-option.correct {
+  border-color: #62c98b;
+  background: #eafff0;
+}
+
+.color-shape-option.wrong {
+  border-color: #ff9696;
+  background: #fff0f0;
+}
+
+.color-circle {
+  width: 65px;
+  height: 65px;
+  border-radius: 50%;
+  box-shadow: inset 0 -5px 10px rgba(0, 0, 0, 0.08);
+}
+
+.shape-icon {
+  display: block;
+  width: 65px;
+  height: 65px;
+  background: #a88ae6;
+}
+
+.shape-icon.circle {
+  border-radius: 50%;
+}
+
+.shape-icon.square {
+  border-radius: 9px;
+}
+
+.shape-icon.triangle {
+  width: 0;
+  height: 0;
+  background: transparent;
+  border-left: 36px solid transparent;
+  border-right: 36px solid transparent;
+  border-bottom: 65px solid #a88ae6;
+}
+
+.shape-icon.rectangle {
+  width: 75px;
+  height: 48px;
+  border-radius: 8px;
+}
+
+.option-result {
+  position: absolute;
+  top: 8px;
+  right: 12px;
+  font-size: 20px;
+}
+
+.color-shape-option.correct .option-result {
+  color: #28a75b;
+}
+
+.color-shape-option.wrong .option-result {
+  color: #e15b5b;
+}
+
+.challenge-feedback {
+  margin-top: 28px;
+  padding: 20px;
+  background: #fff8e9;
+  border-radius: 20px;
+}
+
+.challenge-feedback p {
+  font-size: 19px;
+  font-weight: 800;
+  color: #70563a;
+}
+
+.challenge-feedback button,
+.game-completed button {
+  border: none;
+  padding: 13px 28px;
+  border-radius: 30px;
+  background: linear-gradient(90deg, #f6a66d, #c18eea);
+  color: white;
+  font-size: 15px;
+  font-weight: 800;
+  cursor: pointer;
+  font-family: "Nunito", sans-serif;
+}
+
+.game-completed {
+  text-align: center;
+  padding: 30px 10px;
+}
+
+.completion-stars {
+  font-size: 42px;
+}
+
+.game-completed h3 {
+  font-family: "Baloo 2", cursive;
+  font-size: 35px;
+  color: #7350a0;
+}
+
+.game-completed p {
+  color: #82768f;
+}
+
+.game-completed h2 {
+  font-size: 48px;
+  color: #f19a59;
+}
+
+.creative-decoration {
+  margin: 35px auto 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  color: #72568f;
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.creative-decoration:first-letter {
+  font-size: 45px;
+}
+
+@media (max-width: 650px) {
+  .color-shape-section {
+    padding: 70px 5%;
+  }
+
+  .color-shape-game {
+    padding: 22px 15px;
+  }
+
+  .color-shape-options {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .color-shape-option {
+    min-height: 135px;
+  }
+
+  .challenge-content h3 {
+    font-size: 26px;
+  }
+
+  .game-topbar {
+    font-size: 13px;
+  }
+}

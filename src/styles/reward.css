@@ -1,0 +1,270 @@
+
+.rewards-section {
+  padding: 100px 7%;
+  background: linear-gradient(135deg, #fff5dc, #fceafa, #e9f7ff);
+}
+
+.rewards-container {
+  max-width: 1050px;
+  margin: auto;
+}
+
+.rewards-heading {
+  text-align: center;
+  margin-bottom: 45px;
+}
+
+.rewards-heading > span {
+  display: inline-block;
+  padding: 9px 20px;
+  border-radius: 30px;
+  background: white;
+  color: #d99b42;
+  font-size: 13px;
+  font-weight: 900;
+  letter-spacing: 1px;
+}
+
+.rewards-heading h2 {
+  margin: 15px 0 5px;
+  color: #57436d;
+  font-family: "Baloo 2", cursive;
+  font-size: clamp(36px, 5vw, 55px);
+}
+
+.rewards-heading h2 strong {
+  color: #ed9b5e;
+}
+
+.rewards-heading p {
+  color: #92839d;
+  font-size: 17px;
+}
+
+.rewards-summary {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.reward-stat {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  padding: 25px;
+  border-radius: 24px;
+  background: white;
+  box-shadow: 0 10px 30px rgba(90, 70, 110, 0.08);
+}
+
+.reward-stat > svg {
+  font-size: 35px;
+}
+
+.star-stat > svg {
+  color: #f6bd43;
+}
+
+.game-stat > svg {
+  color: #6ca9e9;
+}
+
+.trophy-stat > svg {
+  color: #d89b56;
+}
+
+.reward-stat div {
+  display: flex;
+  flex-direction: column;
+}
+
+.reward-stat strong {
+  font-size: 28px;
+  color: #514366;
+}
+
+.reward-stat span {
+  color: #96899f;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.learning-progress,
+.activity-rewards,
+.badge-area {
+  background: white;
+  padding: 30px;
+  margin-top: 25px;
+  border-radius: 25px;
+  box-shadow: 0 10px 30px rgba(90, 70, 110, 0.06);
+}
+
+.progress-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.progress-heading h3,
+.activity-rewards h3,
+.badge-area h3 {
+  color: #59486f;
+  font-family: "Baloo 2", cursive;
+  font-size: 24px;
+  margin: 0 0 18px;
+}
+
+.progress-heading strong {
+  color: #e9a25e;
+  font-size: 22px;
+}
+
+.rewards-progress-track {
+  height: 16px;
+  background: #f1eaf7;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.rewards-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #f4b46d, #c18eea);
+  border-radius: inherit;
+}
+
+.learning-progress > p {
+  color: #95889e;
+  margin: 14px 0 0;
+}
+
+.activity-reward-grid {
+  display: grid;
+  gap: 14px;
+}
+
+.activity-reward {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 16px;
+  border-radius: 17px;
+  background: #faf7fc;
+  border: 2px solid transparent;
+}
+
+.activity-done {
+  background: #f0fff4;
+  border-color: #b8eac8;
+}
+
+.activity-emoji {
+  font-size: 34px;
+}
+
+.activity-reward div {
+  flex: 1;
+}
+
+.activity-reward h4 {
+  margin: 0;
+  color: #59486f;
+  font-size: 16px;
+}
+
+.activity-reward p {
+  margin: 4px 0 0;
+  color: #988ca1;
+  font-size: 13px;
+}
+
+.activity-status {
+  color: #68af82;
+  font-size: 14px;
+  font-weight: 800;
+}
+
+.badge-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.achievement-badge {
+  padding: 22px 12px;
+  border-radius: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 9px;
+  text-align: center;
+}
+
+.achievement-badge > span {
+  font-size: 40px;
+}
+
+.achievement-badge strong {
+  color: #665477;
+}
+
+.achievement-badge small {
+  color: #9b8da5;
+}
+
+.badge-unlocked {
+  background: #fff6dc;
+  border: 2px solid #f5d58c;
+}
+
+.badge-locked {
+  background: #f5f2f7;
+  opacity: 0.75;
+}
+
+.reset-rewards {
+  display: block;
+  margin: 30px auto 0;
+  padding: 12px 24px;
+  border: 1px solid #e8c5c5;
+  border-radius: 30px;
+  background: white;
+  color: #bd7777;
+  font-family: "Nunito", sans-serif;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+@media (max-width: 700px) {
+  .rewards-section {
+    padding: 70px 5%;
+  }
+
+  .rewards-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .reward-stat {
+    justify-content: flex-start;
+  }
+
+  .learning-progress,
+  .activity-rewards,
+  .badge-area {
+    padding: 22px 16px;
+  }
+
+  .badge-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .activity-reward {
+    gap: 10px;
+    padding: 12px;
+  }
+
+  .activity-emoji {
+    font-size: 28px;
+  }
+}

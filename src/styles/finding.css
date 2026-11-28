@@ -1,0 +1,423 @@
+.finding-section {
+  position: relative;
+  overflow: hidden;
+  padding: 100px 7% 120px;
+  background: linear-gradient(
+    180deg,
+    #f5eaff,
+    #fff0e9 55%,
+    #fff8df
+  );
+}
+
+.finding-container {
+  max-width: 1200px;
+  margin: auto;
+  position: relative;
+  z-index: 2;
+}
+
+.finding-heading {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.finding-label {
+  display: inline-block;
+  background: white;
+  padding: 10px 22px;
+  color: #a27bc5;
+  font-weight: 900;
+  border-radius: 30px;
+  margin-bottom: 18px;
+}
+
+.finding-heading h2 {
+  font-family: 'Baloo 2', cursive;
+  font-size: clamp(2.5rem, 5vw, 4rem);
+  line-height: 1.1;
+  color: #49436d;
+}
+
+.finding-heading h2 span {
+  color: #e99a78;
+}
+
+.finding-heading p {
+  margin-top: 15px;
+  font-weight: 700;
+  color: #77728c;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* Game container */
+
+.finding-game {
+  background: white;
+  padding: 40px;
+  border-radius: 35px;
+  box-shadow: 0 15px 50px rgba(120, 90, 130, 0.09);
+}
+
+.finding-topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+
+.level-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.level-info span {
+  font-size: 13px;
+  font-weight: 800;
+  color: #9992aa;
+}
+
+.level-info strong {
+  color: #8870b2;
+  font-size: 20px;
+}
+
+.finding-score {
+  background: #fff2c8;
+  color: #a77e37;
+  padding: 12px 20px;
+  border-radius: 20px;
+  font-weight: 900;
+}
+
+.progress-track {
+  width: 100%;
+  height: 12px;
+  border-radius: 20px;
+  background: #f1eaf7;
+  overflow: hidden;
+  margin-top: 20px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #b59ae6, #f4a6ad);
+  border-radius: 20px;
+}
+
+/* Detective character */
+
+.detective-area {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin: 45px 0;
+}
+
+.detective-fox {
+  position: relative;
+  font-size: 100px;
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  background: #ffe4c9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.detective-fox span {
+  position: absolute;
+  right: -12px;
+  top: -10px;
+  font-size: 42px;
+  transform: rotate(-20deg);
+}
+
+.detective-message {
+  background: #fff4e9;
+  border-radius: 25px;
+  padding: 22px 28px;
+  max-width: 470px;
+}
+
+.detective-message strong {
+  color: #e99a78;
+  font-size: 15px;
+}
+
+.detective-message h3 {
+  font-family: 'Baloo 2', cursive;
+  font-size: 27px;
+  color: #49436d;
+  margin-top: 8px;
+}
+
+.detective-message h3 span {
+  color: #e99a78;
+}
+
+.detective-message p {
+  color: #827b91;
+  font-weight: 700;
+  margin-top: 5px;
+  line-height: 1.6;
+}
+
+/* Character choices */
+
+.character-options {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+
+.character-option {
+  border: 3px solid transparent;
+  border-radius: 25px;
+  min-height: 185px;
+  background: #f6efff;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: background 0.3s, border-color 0.3s;
+}
+
+.character-option:nth-child(2) {
+  background: #eaf6ff;
+}
+
+.character-option:nth-child(3) {
+  background: #fff2e3;
+}
+
+.character-option:nth-child(4) {
+  background: #e9f8eb;
+}
+
+.character-option:disabled {
+  cursor: default;
+}
+
+.option-emoji {
+  font-size: 75px;
+  transition: transform 0.3s;
+}
+
+.option-name {
+  font-family: 'Baloo 2', cursive;
+  font-size: 21px;
+  font-weight: 800;
+  color: #655b79;
+}
+
+.character-option:hover:not(:disabled) .option-emoji {
+  transform: rotate(-10deg) scale(1.1);
+}
+
+.character-option.option-correct {
+  border-color: #55c68b;
+  background: #e1f9e9;
+}
+
+.character-option.option-wrong {
+  border-color: #f08d8d;
+  background: #ffe6e3;
+}
+
+.character-option.option-reveal {
+  border-color: #55c68b;
+  background: #e1f9e9;
+}
+
+/* Feedback */
+
+.finding-feedback {
+  margin-top: 35px;
+  padding: 22px;
+  border-radius: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-weight: 900;
+}
+
+.feedback-success {
+  background: #e7f9ed;
+  color: #39885a;
+}
+
+.feedback-error {
+  background: #fff2df;
+  color: #b9874e;
+}
+
+.finding-feedback button,
+.game-completed button {
+  background: #a78ad5;
+  color: white;
+  padding: 13px 24px;
+  border: none;
+  border-radius: 25px;
+  font-weight: 900;
+  transition: 0.3s;
+}
+
+.finding-feedback button:hover,
+.game-completed button:hover {
+  transform: translateY(-3px);
+  background: #8d70bd;
+}
+
+/* Completed game */
+
+.game-completed {
+  text-align: center;
+  padding: 55px 15px;
+}
+
+.completion-confetti {
+  font-size: 35px;
+  letter-spacing: 10px;
+}
+
+.completion-character {
+  font-size: 100px;
+  margin: 15px 0;
+}
+
+.game-completed h2 {
+  font-family: 'Baloo 2', cursive;
+  font-size: 40px;
+  color: #8d70bd;
+}
+
+.game-completed p {
+  color: #77728c;
+  font-weight: 800;
+  margin: 15px 0;
+}
+
+.final-score {
+  display: inline-block;
+  background: #fff2c8;
+  padding: 15px 30px;
+  border-radius: 20px;
+  color: #a77e37;
+  font-size: 27px;
+  font-weight: 900;
+  margin-bottom: 25px;
+}
+
+/* Background decoration */
+
+.finding-decoration {
+  position: absolute;
+  font-size: 65px;
+  opacity: 0.65;
+  animation: findingFloat 5s infinite ease-in-out;
+}
+
+.decoration-one {
+  top: 10%;
+  left: 2%;
+}
+
+.decoration-two {
+  top: 30%;
+  right: 3%;
+}
+
+.decoration-three {
+  bottom: 10%;
+  left: 7%;
+}
+
+@keyframes findingFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+.finding-footer {
+  text-align: center;
+  margin-top: 45px;
+  font-family: 'Baloo 2', cursive;
+  font-size: 23px;
+  font-weight: 800;
+  color: #a27bc5;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+  .character-options {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .finding-game {
+    padding: 25px;
+  }
+}
+
+@media (max-width: 550px) {
+  .finding-section {
+    padding: 75px 5% 100px;
+  }
+
+  .detective-area {
+    flex-direction: column;
+    text-align: center;
+    gap: 20px;
+  }
+
+  .detective-message {
+    padding: 20px;
+  }
+
+  .detective-message h3 {
+    font-size: 23px;
+  }
+
+  .character-option {
+    min-height: 155px;
+  }
+
+  .option-emoji {
+    font-size: 55px;
+  }
+
+  .option-name {
+    font-size: 17px;
+  }
+
+  .finding-topbar {
+    align-items: flex-start;
+  }
+
+  .finding-score {
+    padding: 10px;
+    font-size: 13px;
+  }
+
+  .finding-feedback {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .game-completed h2 {
+    font-size: 30px;
+  }
+}

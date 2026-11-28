@@ -1,0 +1,78 @@
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito+Sans:wght@400;500;600;700;800;900&display=swap');
+/* @import url('https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700;800&family=Nunito:wght@400;500;600;700;800;900&display=swap'); */
+
+:root {
+  font-family: 'Nunito', sans-serif;
+  color: #39365b;
+  background: #fffaf0;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #172554;
+  font-family: "Nunito Sans", sans-serif;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 320px;
+  overflow-x: hidden;
+}
+
+button, a {
+  font: inherit;
+}
+
+a {
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+}
+
+::selection {
+  background: #ffd5a6;
+  color: #493b65;
+}
+
+.placeholder-section {
+  min-height: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  padding: 40px 20px;
+  text-align: center;
+  background: #fffaf0;
+}
+
+.placeholder-section:nth-child(2) {
+  background: #fff0e9;
+}
+
+.placeholder-section:nth-child(3) {
+  background: #eaf8ff;
+}
+
+.placeholder-section h2 {
+  font-family: 'Baloo 2', cursive;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.placeholder-section p {
+  color: #77728c;
+  font-size: 1.1rem;
+}
